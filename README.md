@@ -15,9 +15,9 @@ B.Tech Computer Science, Sanjay Ghodawat University · Open to internships
 
 ## About
 
-I build React.js interfaces and run the operations around them. I'm **Frontend & Operations Lead at Novynth Labs**, an early-stage startup, and I built the frontend of the official **Technophilia 4.0** website, an 11-event state-level fest.
+I build React.js interfaces and run the operations around them. Currently **Frontend & Operations Lead at Novynth Labs**, an early-stage startup.
 
-Currently focused on React.js projects, frontend and full-stack internships, and Git and GitHub workflows.
+Focused on React.js projects, frontend and full-stack internships, and Git and GitHub workflows.
 
 ---
 
@@ -25,7 +25,7 @@ Currently focused on React.js projects, frontend and full-stack internships, and
 
 | Role | Organization | Period |
 | ---- | ------------ | ------ |
-| **Frontend Lead** (also Operations Lead) | Novynth Labs | Aug 2026 – Present |
+| **Frontend & Operations Lead** | Novynth Labs | Aug 2026 – Present |
 | **Web Developer** | Yukti Yantra | Jul 2025 – May 2026 |
 
 - Building responsive, user-facing React.js interfaces at an early-stage startup
@@ -40,50 +40,29 @@ Currently focused on React.js projects, frontend and full-stack internships, and
 | **CertMailer** | Self-hosted certificate generator and bulk mailer | React, TypeScript, Node.js, Express | [Code](https://github.com/jiya1248/CertMailer) |
 | **Safar Saga Travels** | Multi-page travel website with tours, blog and booking inquiry form | React, Vite, React Router | [Code](https://github.com/jiya1248/Safar-Saga-Travels) · [Live Demo](https://safarsagartravel.netlify.app/) |
 
-### CertMailer
-
-Generates certificates in bulk and emails them personally. Reusable for workshops, hackathons, courses and conferences.
+**CertMailer** generates certificates in bulk and emails them personally, for workshops, hackathons, courses and conferences.
 
 - Guided 10-step workflow: template upload, drag-and-drop name editor, Excel/CSV import, preview and batch PDF generation
 - Gmail API (OAuth) and SMTP sending, with test emails, pre-flight checks and live progress tracking
 - Single-admin login with JWT cookies and encrypted stored credentials
 - Docker support and automated tests
 
-### Safar Saga Travels
-
-A multi-page travel website with tour and package pages, a blog, service pages and a booking inquiry form.
-
 ---
 
 ## Skills
 
-### Frontend
+**Frontend**
 
 ![](https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,vite)
 
-### Backend & Database
+**Backend & Tools**
 
-![](https://skillicons.dev/icons?i=nodejs,express,sqlite)
+![](https://skillicons.dev/icons?i=nodejs,express,git,github,docker,vscode)
 
-### Tools & DevOps
-
-![](https://skillicons.dev/icons?i=git,github,docker,vscode)
-
-### Operations & Leadership
-
-Operations management · Project management · Event and team leadership
-
-### Design & Creative
-
-Canva · Video editing
-
-### Certifications
-
-Git, GitLab & GitHub Fundamentals · Docker Decoded · Project Management · Fundamentals of Digital Marketing
-
-### Languages
-
-Hindi · Marathi · English
+**Operations & Leadership:** Operations management · Event and team leadership
+**Design:** Canva · Video editing
+**Certifications:** Git, GitLab & GitHub Fundamentals · Docker Decoded · Project Management · Fundamentals of Digital Marketing
+**Languages:** Hindi · Marathi · English
 
 ---
 
@@ -91,7 +70,6 @@ Hindi · Marathi · English
 
 | Role | Organization | Period |
 | ---- | ------------ | ------ |
-| **Operations Lead** | Novynth Labs | Aug 2026 – Present |
 | **President** (Vice President, Aug 2025 – Jul 2026) | ACSES, Sanjay Ghodawat University | Jul 2026 – Present |
 | **Event Lead** | Unstop Igniters Club, SGU | Sep 2026 – Present |
 | **Operational Head** | GDG On Campus SGU | Oct 2025 – Sep 2026 |
