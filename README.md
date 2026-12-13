@@ -9,7 +9,7 @@ Building clean, useful web projects and learning something new every day.
 ## 👩‍💻 About Me
 
 - 🎓 B.Tech, 3rd Year, Sanjay Ghodawat University
-- 💻 Interested in web development and operations roles
+- 💻 Interested in web development and business operations roles (process management, coordination, reporting)
 - ⚛️ Working with React.js, TypeScript, Node.js, HTML and CSS
 - 🛠️ Built a full-stack certificate and bulk-mailing platform
 - 🎨 Design and video editing with Canva
@@ -106,7 +106,10 @@ Looking for opportunities as:
 
 - Junior Developer
 - Frontend / React Developer
-- Operations roles
+- Operations Executive
+- Business Operations Associate
+- Operations Analyst
+- Project / Program Coordinator
 
 ---
 
