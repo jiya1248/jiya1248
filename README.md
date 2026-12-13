@@ -42,10 +42,12 @@ A self-hosted **certificate generator and bulk mailer** for workshops, hackathon
 
 - **Guided 10-step workflow:** template upload, drag-and-drop name editor, Excel/CSV import, preview and batch PDF generation
 - **Gmail API (OAuth) and SMTP** sending, with test emails, pre-flight checks and live progress tracking
-- **Secure by design:** single-admin login with JWT cookies and encrypted stored credentials
-- **Docker support** and automated tests
+- **Duplicate-send protection:** atomic job claiming so no recipient is emailed twice
+- **Multi-user accounts** with isolated dashboards, batches and campaigns, covered by integration tests
+- **Secure by design:** JWT auth in HTTP-only cookies, hashed passwords and AES-256-GCM encrypted SMTP and OAuth credentials
+- **Deployable** with Docker, Vercel or Netlify, with unit, integration and Playwright end-to-end tests
 
-**Tech Stack:** React, TypeScript, Vite, Tailwind CSS, Node.js, Express
+**Tech Stack:** React, TypeScript, Vite, Tailwind CSS, Node.js, Express, PostgreSQL, SQLite
 
 **Links:** [Source Code](https://github.com/jiya1248/CertMailer)
 
