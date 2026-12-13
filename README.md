@@ -29,7 +29,8 @@ Focused on React.js projects, frontend and full-stack internships, and Git and G
 | **Web Developer** | Yukti Yantra | Jul 2025 – May 2026 |
 
 - Building responsive, user-facing React.js interfaces at an early-stage startup
-- Designed the UI and built the frontend of the official **Technophilia 4.0** website, an 11-event state-level fest
+- Designed the UI and built the frontend of the official **Technophilia 4.0** website, the 11-event technical fest of Sanjay Ghodawat University
+- Built the business website for **Arihant Auto Point** as a Web Developer at Yukti Yantra
 
 ---
 
@@ -63,6 +64,25 @@ A **multi-page travel website** where visitors can browse tours, read travel art
 **Tech Stack:** React, Vite, React Router, AOS, CSS
 
 **Links:** [Source Code](https://github.com/jiya1248/Safar-Saga-Travels) · [Live Demo](https://safarsagartravel.netlify.app/)
+
+---
+
+### 03 — Technophilia 4.0
+
+The **official website of Technophilia 4.0**, the technical fest of Sanjay Ghodawat University, covering coding challenges, gaming, robotics, innovation events and a hackathon.
+
+- **Designed the UI** and **built the frontend** of the site
+- **11 events** presented for the fest
+
+**Links:** [Live Demo](https://technophili-4-0.vercel.app/)
+
+---
+
+### 04 — Arihant Auto Point
+
+A **business website** built for Arihant Auto Point during my Web Developer role at Yukti Yantra.
+
+**Links:** [Live Demo](https://arihant-auto-point.netlify.app/)
 
 ---
 
