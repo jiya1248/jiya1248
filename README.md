@@ -33,27 +33,36 @@ Focused on React.js projects, frontend and full-stack internships, and Git and G
 
 ---
 
-## Projects
+## 🔥 Project Highlights
 
-| Project | What it is | Tech | Links |
-| ------- | ---------- | ---- | ----- |
-| **CertMailer** | Self-hosted certificate generator and bulk mailer | React, TypeScript, Node.js, Express | [Code](https://github.com/jiya1248/CertMailer) |
-| **Safar Saga Travels** | Multi-page travel website with tours, blog and booking inquiry form | React, Vite, React Router | [Code](https://github.com/jiya1248/Safar-Saga-Travels) · [Live Demo](https://safarsagartravel.netlify.app/) |
+### 01 — CertMailer
 
-**CertMailer** generates certificates in bulk and emails them personally, for workshops, hackathons, courses and conferences.
+A self-hosted **certificate generator and bulk mailer** for workshops, hackathons, courses and conferences.
 
-- Guided 10-step workflow: template upload, drag-and-drop name editor, Excel/CSV import, preview and batch PDF generation
-- Gmail API (OAuth) and SMTP sending, with test emails, pre-flight checks and live progress tracking
-- Single-admin login with JWT cookies and encrypted stored credentials
-- Docker support and automated tests
+- **Guided 10-step workflow:** template upload, drag-and-drop name editor, Excel/CSV import, preview and batch PDF generation
+- **Gmail API (OAuth) and SMTP** sending, with test emails, pre-flight checks and live progress tracking
+- **Secure by design:** single-admin login with JWT cookies and encrypted stored credentials
+- **Docker support** and automated tests
 
-**Safar Saga Travels** is a multi-page travel website where visitors can browse tours, read travel articles and send a booking inquiry. [Live demo](https://safarsagartravel.netlify.app/)
+**Tech Stack:** React, TypeScript, Vite, Tailwind CSS, Node.js, Express
 
-- Tours listing with a detail page for each travel package
-- Services pages and a blog with individual article pages
-- Booking inquiry form, plus About, Careers, Contact, FAQ, Privacy and Terms pages
-- Client-side routing with React Router and a shared layout (navbar and footer)
-- Scroll animations with AOS, deployed on Netlify
+**Links:** [Source Code](https://github.com/jiya1248/CertMailer)
+
+---
+
+### 02 — Safar Saga Travels
+
+A **multi-page travel website** where visitors can browse tours, read travel articles and send a booking inquiry.
+
+- **Tours** listing with a detail page for each travel package
+- **Services pages** and a **blog** with individual article pages
+- **Booking inquiry form,** plus About, Careers, Contact, FAQ, Privacy and Terms pages
+- **Client-side routing** with React Router and a shared layout (navbar and footer)
+- **Scroll animations** with AOS, deployed on Netlify
+
+**Tech Stack:** React, Vite, React Router, AOS, CSS
+
+**Links:** [Source Code](https://github.com/jiya1248/Safar-Saga-Travels) · [Live Demo](https://safarsagartravel.netlify.app/)
 
 ---
 
