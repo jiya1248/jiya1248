@@ -50,10 +50,10 @@
 
 ## 📂 Featured Projects
 
-| Project | Category | Tech | Source |
-| ------- | -------- | ---- | ------ |
-| **CertMailer** | Full-Stack Certificate Generator & Bulk Mailer | React, TypeScript, Node.js, SQLite | [GitHub](https://github.com/jiya1248/CertMailer) |
-| **Safar Saga Travels** | Multi-page Travel Website | React, Vite, React Router | [GitHub](https://github.com/jiya1248/Safar-Saga-Travels) |
+| Project | Category | Tech | Source | Live Demo |
+| ------- | -------- | ---- | ------ | --------- |
+| **CertMailer** | Full-Stack Certificate Generator & Bulk Mailer | React, TypeScript, Node.js, SQLite | [GitHub](https://github.com/jiya1248/CertMailer) | Self-hosted |
+| **Safar Saga Travels** | Multi-page Travel Website | React, Vite, React Router | [GitHub](https://github.com/jiya1248/Safar-Saga-Travels) | [Live Demo](https://safarsagartravel.netlify.app/) |
 
 ---
 
@@ -78,6 +78,8 @@
 ### 02 — Safar Saga Travels 🧳
 
 > A multi-page travel website for browsing tours and packages and making bookings.
+
+🔗 **[View Live Demo](https://safarsagartravel.netlify.app/)** · [Source Code](https://github.com/jiya1248/Safar-Saga-Travels)
 
 - 🗺️ **Home, Tours, Package Details, Services and Booking** pages
 - 📝 **Blog** with article detail pages
