@@ -107,9 +107,10 @@ Looking for opportunities as:
 - Junior Developer
 - Frontend / React Developer
 - Operations Executive
-- Business Operations Associate
 - Operations Analyst
 - Project / Program Coordinator
+
+**Preferred Locations:** Pune, Mumbai, Kolhapur & Bangalore, India.
 
 ---
 
