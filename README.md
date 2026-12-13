@@ -75,6 +75,7 @@ Focused on React.js projects, frontend and full-stack internships, and Git and G
 | **Operational Head** | GDG On Campus SGU | Oct 2025 – Sep 2026 |
 
 - Led the university's **Smart India Hackathon internal round**: 90 teams, 500+ students, 20 advanced to the next round
+- Led **Triwizathon**, a national-level hackathon
 
 ---
 
