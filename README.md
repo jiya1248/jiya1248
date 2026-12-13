@@ -57,10 +57,33 @@ A multi-page travel website with tour and package pages, a blog, service pages a
 
 ## Skills
 
-![](https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,vite,nodejs,express,sqlite,git,github,docker,vscode)
+### Frontend
 
-**Also:** Canva · Video editing
-**Certifications:** Git, GitLab & GitHub Fundamentals · Docker Decoded · Project Management · Fundamentals of Digital Marketing
+![](https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,vite)
+
+### Backend & Database
+
+![](https://skillicons.dev/icons?i=nodejs,express,sqlite)
+
+### Tools & DevOps
+
+![](https://skillicons.dev/icons?i=git,github,docker,vscode)
+
+### Operations & Leadership
+
+Operations management · Project management · Event and team leadership
+
+### Design & Creative
+
+Canva · Video editing
+
+### Certifications
+
+Git, GitLab & GitHub Fundamentals · Docker Decoded · Project Management · Fundamentals of Digital Marketing
+
+### Languages
+
+Hindi · Marathi · English
 
 ---
 
@@ -74,9 +97,6 @@ A multi-page travel website with tour and package pages, a blog, service pages a
 | **Operational Head** | GDG On Campus SGU | Oct 2025 – Sep 2026 |
 
 - Led the university's **Smart India Hackathon internal round**: 90 teams, 500+ students, 20 advanced to the next round
-
-**Skills:** Operations management · Project management · Event and team leadership
-**Languages:** Hindi · Marathi · English
 
 ---
 
