@@ -76,10 +76,21 @@ A **multi-page travel website** where visitors can browse tours, read travel art
 
 ![](https://skillicons.dev/icons?i=nodejs,express,git,github,docker,vscode)
 
-**Operations & Leadership:** Operations management · Event and team leadership
-**Design:** Canva · Video editing
-**Certifications:** Git, GitLab & GitHub Fundamentals · Docker Decoded · Project Management · Fundamentals of Digital Marketing
-**Languages:** Hindi · Marathi · English
+**Operations & Leadership**
+
+Operations management · Event and team leadership
+
+**Design & Creative**
+
+Canva · Video editing
+
+**Certifications**
+
+Git, GitLab & GitHub Fundamentals · Docker Decoded · Project Management · Fundamentals of Digital Marketing
+
+**Languages**
+
+Hindi · Marathi · English
 
 ---
 
