@@ -47,6 +47,14 @@ Focused on React.js projects, frontend and full-stack internships, and Git and G
 - Single-admin login with JWT cookies and encrypted stored credentials
 - Docker support and automated tests
 
+**Safar Saga Travels** is a multi-page travel website where visitors can browse tours, read travel articles and send a booking inquiry. [Live demo](https://safarsagartravel.netlify.app/)
+
+- Tours listing with a detail page for each travel package
+- Services pages and a blog with individual article pages
+- Booking inquiry form, plus About, Careers, Contact, FAQ, Privacy and Terms pages
+- Client-side routing with React Router and a shared layout (navbar and footer)
+- Scroll animations with AOS, deployed on Netlify
+
 ---
 
 ## Skills
