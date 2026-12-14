@@ -38,7 +38,7 @@ Focused on React.js projects, frontend and full-stack internships, and Git and G
 
 ### 01 — CertMailer
 
-A self-hosted **certificate generator and bulk mailer** for workshops, hackathons, courses and conferences.
+A **certificate generator and bulk mailer** for workshops, hackathons, courses and conferences.
 
 - **Guided 10-step workflow:** template upload, drag-and-drop name editor, Excel/CSV import, preview and batch PDF generation
 - **Gmail API (OAuth) and SMTP** sending, with test emails, pre-flight checks and live progress tracking
@@ -49,7 +49,7 @@ A self-hosted **certificate generator and bulk mailer** for workshops, hackathon
 
 **Tech Stack:** React, TypeScript, Vite, Tailwind CSS, Node.js, Express, PostgreSQL, SQLite
 
-**Links:** [Source Code](https://github.com/jiya1248/CertMailer)
+**Links:** [Source Code](https://github.com/jiya1248/CertMailer) · [Live Demo](https://certmailer-one.vercel.app/)
 
 ---
 
